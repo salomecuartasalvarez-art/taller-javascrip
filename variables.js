@@ -1,6 +1,6 @@
-var nombre = "Tu nombre";
+var nombre = "Alex";
 let edad = 25;
-const ciudad = "Tu ciudad";
+const ciudad = "Madrid";
 
 console.log("Mi nombre es " + nombre + ".");
 console.log("Tengo " + edad + " años.");
